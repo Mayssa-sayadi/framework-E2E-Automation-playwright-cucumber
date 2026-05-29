@@ -1,0 +1,241 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "computers-/-accessories-/-add-to-cart;user-cannot-add-the-first-accessory-to-cart-without-prerequisite-product",
+        "keyword": "Scenario",
+        "line": 13,
+        "name": "User cannot add the first accessory to cart without prerequisite product",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 919254399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I navigate to webShop website",
+            "match": {
+              "location": "tests\\steps\\login\\LoginShopSteps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3033977700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I click on the Log in link",
+            "match": {
+              "location": "tests\\steps\\login\\LoginShopSteps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 761381200
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "email",
+                      "{userEmail}"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "password",
+                      "$Z4J2ra!U98h!"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I enter valid credentials",
+            "match": {
+              "location": "tests\\steps\\login\\LoginShopSteps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 245757299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "I click on the Log in button",
+            "match": {
+              "location": "tests\\steps\\login\\LoginShopSteps.ts:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 506675899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "I verify that I am redirected to the homepage with email '{userEmail}'",
+            "match": {
+              "location": "tests\\steps\\login\\LoginShopSteps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 163471799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "I navigate to computers",
+            "match": {
+              "location": "tests\\steps\\computers\\ComputersSteps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 808702400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "I go to Accessories",
+            "match": {
+              "location": "tests\\steps\\computers\\ComputersSteps.ts:110"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 593451300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "I choose the first accessory",
+            "match": {
+              "location": "tests\\steps\\computers\\ComputersSteps.ts:116"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 542776700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "I click add to cart",
+            "match": {
+              "location": "tests\\steps\\computers\\ComputersSteps.ts:122"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 707444199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "I should see the message warning 'This product requires the following product is added to the cart: TCP Instructor Led Training'",
+            "match": {
+              "location": "tests\\steps\\computers\\ComputersSteps.ts:128"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 188226099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "I navigate to the shopping cart",
+            "match": {
+              "location": "tests\\steps\\computers\\ComputersSteps.ts:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 498608300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "I should have an empty shopping cart",
+            "match": {
+              "location": "tests\\steps\\computers\\ComputersSteps.ts:133"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 121615499
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 542090800
+            },
+            "embeddings": [
+              {
+                "data": "QnJvd3NlcjpjaHJvbWl1bSBWZXJzaW9uOiAxNDguMC43Nzc4Ljk2",
+                "mime_type": "text/plain"
+              },
+              {
+                "data": "U3RhdHVzOiBQQVNTRUQuIER1cmF0aW9uOjBz",
+                "mime_type": "text/plain"
+              }
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "name": "@e2e",
+            "line": 1
+          },
+          {
+            "name": "@accessories",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "computers-/-accessories-/-add-to-cart",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Computers / Accessories / Add to Cart",
+    "tags": [
+      {
+        "name": "@e2e",
+        "line": 1
+      },
+      {
+        "name": "@accessories",
+        "line": 1
+      }
+    ],
+    "uri": "tests\\feature\\happy-path\\computers\\accessories\\accessories.feature"
+  }
+]
